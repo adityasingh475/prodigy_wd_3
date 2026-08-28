@@ -152,35 +152,6 @@ Or use **Live Server** in VS Code.
 
 ---
 
-# 📸 Screenshots
-
-> Add your screenshots here after uploading them.
-
-### 🏠 Home Page
-
-```
-assets/home.png
-```
-
-### 🎮 Game Interface
-
-```
-assets/game.png
-```
-
-### 🏆 Winner Popup
-
-```
-assets/winner.png
-```
-
-### 🌙 Dark Mode
-
-```
-assets/darkmode.png
-```
-
----
 
 # 💡 Future Improvements
 
